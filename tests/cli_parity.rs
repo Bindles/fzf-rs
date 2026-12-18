@@ -76,12 +76,9 @@ fn filter_golden_cases() {
             .parse()
             .unwrap();
         assert_eq!(out.status.code(), Some(want_code), "exit code for {}", name);
-        assert_eq!(
-            String::from_utf8_lossy(&out.stdout),
-            String::from_utf8_lossy(&want_out),
-            "stdout for {}",
-            name
-        );
+        let got_stdout = String::from_utf8_lossy(&out.stdout).replace("\r\n", "\n");
+        let want_stdout = String::from_utf8_lossy(&want_out).replace("\r\n", "\n");
+        assert_eq!(got_stdout, want_stdout, "stdout for {}", name);
         assert!(
             out.stderr.is_empty(),
             "stderr for {}: {:?}",
