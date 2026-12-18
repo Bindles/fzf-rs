@@ -1,0 +1,19 @@
+src/main.rs
+src/lib.rs
+src/algo/algo.go
+README.md
+docs/SPEC.md
+foo
+foo bar
+bar foo
+FooBar
+fooBar
+foo_bar
+fuzzy-finder
+fuzzyfinder
+café
+日本語
+a_b_c
+  foo  
+
+zzz
